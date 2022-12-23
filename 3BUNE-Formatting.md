@@ -1,7 +1,7 @@
 | Command | Parameters | Action | Example | Standard? |
 |---------|------------|--------|---------|-----------|
 | [:*parameter1*] | Parameter1 - String | Display a totoz | [:cookie chat]| yes |
-| [steam:*parameter1*] | Parameter1 - Number | Links to a Steam game | [steam]| no |
+| [steam:*parameter1*] | Parameter1 - Number | Links to a Steam game | [steam:223470]| no |
 | ==> *parameter1* <== | Parameter1 - String | Displays a Moment | ==> moment when your code works <== | yes |
 | *parameter1*< | Parameter1 - String | Bigornophone | SafariSuridTech1< | yes |
 
