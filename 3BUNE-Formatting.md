@@ -7,6 +7,9 @@
 | \**parameter1*\* | Parameter1 - String | Italic | \*test\* | doesn't seem to be |
 | \*\**parameter1*\*\* | Parameter1 - String | Bold | \*\*test\*\* | doesn't seem to be |
 | \*\*\**parameter1*\*\*\* | Parameter1 - String | Bold + Italic | \*\*\*test\*\*\* | doesn't seem to be |
+| [url:*parameter1*] | Parameter1 - String | Link to URL | [url:https://example.com] | no |
+| [welcomeuser] | No parameters | Show a cozy welcome sign | [welcomeuser] | no |
+| [zoodelagommette:*parameter1*] | Parameter1 - String | Makes text bold and right on a dark green background | [zoodelagommette:test] | no |
 
 Examples:
 ```
